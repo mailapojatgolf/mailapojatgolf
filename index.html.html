@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mailapojat Golf – Grippien vaihto, Fujikura-varret ja mailat | Helsinki</title>
+<style>
+:root {
+  --green-dark: #143b24;
+  --green-main: #1d5233;
+  --green-light: #eef5f0;
+  --gold: #c8a446;
+  --gold-hover: #b38f34;
+  --cream: #f7f6f0;
+  --dark: #18221c;
+  --gray: #526358;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--dark); background: #fff; }
+header { background: var(--green-dark); box-shadow: 0 2px 12px rgba(0,0,0,0.15); position: sticky; top: 0; z-index: 100; }
+nav { max-width: 1100px; margin: 0 auto; padding: 0.7rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+.logo-link { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; color: var(--cream); font-weight: 800; font-size: 1.3rem; }
+.logo-link img { height: 50px; width: auto; border-radius: 6px; }
+.logo-link span { color: var(--gold); }
+.nav-links { list-style: none; display: flex; gap: 1.5rem; }
+.nav-links a { text-decoration: none; color: var(--cream); font-weight: 600; font-size: 0.95rem; }
+.nav-links a:hover { color: var(--gold); }
+.hero { background: linear-gradient(180deg, var(--green-dark) 0%, var(--green-main) 100%); color: var(--cream); padding: 4.5rem 2rem 5.5rem; text-align: center; }
+.hero-logo { width: 180px; max-width: 60%; height: auto; margin: 0 auto 1.5rem; display: block; border-radius: 12px; }
+.hero-badge { display: inline-block; background: rgba(200, 164, 70, 0.2); border: 1px solid var(--gold); color: var(--gold); padding: 0.35rem 1.1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 700; margin-bottom: 1.2rem; text-transform: uppercase; }
+.hero h1 { font-size: 2.7rem; margin-bottom: 1rem; line-height: 1.15; color: #fff; }
+.hero p { font-size: 1.15rem; color: #dce6df; max-width: 650px; margin: 0 auto 2.2rem; }
+.hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-block; background: var(--gold); color: var(--green-dark); padding: 0.95rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 800; border: none; cursor: pointer; font-size: 1rem; }
+.btn:hover { background: var(--gold-hover); }
+.btn-outline { background: transparent; color: var(--cream); border: 2px solid var(--cream); }
+.btn-outline:hover { background: rgba(255,255,255,0.1); }
+section { max-width: 1100px; margin: 0 auto; padding: 5rem 2rem; }
+.section-header { text-align: center; margin-bottom: 3.2rem; }
+.section-title { font-size: 2.2rem; color: var(--green-dark); margin-bottom: 0.5rem; }
+.section-subtitle { color: var(--gray); font-size: 1.1rem; }
+.bg-light { background-color: var(--green-light); max-width: 100%; }
+.promo-banner { background: linear-gradient(135deg, var(--green-dark) 0%, #1d4d31 100%); color: var(--cream); padding: 2rem; border-radius: 14px; max-width: 800px; margin: 0 auto 2.5rem; border: 2px solid var(--gold); display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; box-shadow: 0 8px 20px rgba(20, 59, 36, 0.15); }
+.promo-tag { display: inline-block; background: var(--gold); color: var(--green-dark); font-size: 0.78rem; font-weight: 800; padding: 0.25rem 0.75rem; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.5rem; }
+.promo-banner h3 { color: #fff; font-size: 1.5rem; margin-bottom: 0.3rem; }
+.promo-banner p { color: #dce6df; font-size: 0.98rem; }
+.promo-price { text-align: right; white-space: nowrap; }
+.promo-price .amount { display: block; font-size: 2.4rem; font-weight: 900; color: var(--gold); line-height: 1; }
+.promo-price .unit { font-size: 0.85rem; color: #dce6df; }
+.grip-highlight { background: #fff; color: var(--green-dark); padding: 1.5rem 2rem; border-radius: 12px; text-align: center; max-width: 800px; margin: 0 auto 1.5rem; border: 1px solid #dbe5df; }
+.grip-highlight h3 { color: var(--green-dark); font-size: 1.35rem; margin-bottom: 0.3rem; }
+.grip-highlight p { font-size: 0.98rem; color: var(--gray); }
+.price-container { max-width: 800px; margin: 0 auto; }
+.price-item { background: #fff; padding: 1.4rem 2rem; border-radius: 10px; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; border-left: 5px solid var(--gold); box-shadow: 0 3px 10px rgba(0,0,0,0.05); }
+.price-info h4 { color: var(--green-dark); font-size: 1.2rem; }
+.price-info span { color: var(--gray); font-size: 0.92rem; }
+.price-tag { font-weight: 800; font-size: 1.3rem; color: var(--green-dark); background: var(--green-light); padding: 0.45rem 1rem; border-radius: 8px; white-space: nowrap; margin-left: 1rem; }
+.price-note { text-align: center; margin-top: 1.5rem; color: var(--gray); font-size: 0.95rem; }
+.shaft-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.shaft-card { background: #fff; border-radius: 14px; border: 1px solid #dbe5df; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,0.06); display: flex; flex-direction: column; }
+.shaft-top { padding: 1.5rem; color: #fff; text-align: center; }
+.shaft-red { background: linear-gradient(135deg, #991b1b 0%, #dc2626 100%); }
+.shaft-blue { background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); }
+.shaft-black { background: linear-gradient(135deg, #0f172a 0%, #334155 100%); }
+.shaft-top h3 { font-size: 1.35rem; margin-bottom: 0.2rem; }
+.shaft-top span { font-size: 0.82rem; opacity: 0.9; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+.shaft-body { padding: 1.8rem; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.shaft-desc { color: var(--gray); font-size: 0.92rem; margin-bottom: 1.4rem; }
+.shaft-selects { margin-bottom: 1.4rem; }
+.shaft-selects label { font-size: 0.85rem; margin-bottom: 0.3rem; color: var(--green-dark); }
+.shaft-selects select { margin-bottom: 0.9rem; padding: 0.7rem; font-size: 0.95rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.card { background: #f8faf9; padding: 2.2rem; border-radius: 12px; border: 1px solid #dbe5df; }
+.card-icon { font-size: 2.2rem; margin-bottom: 1rem; }
+.card h3 { margin-bottom: 0.75rem; color: var(--green-dark); font-size: 1.3rem; }
+.card p { color: var(--gray); }
+.contact-wrapper { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2.5rem; align-items: start; }
+.contact-info-card { background: var(--green-dark); color: var(--cream); padding: 2.5rem; border-radius: 12px; }
+.contact-info-card h3 { color: var(--gold); font-size: 1.5rem; margin-bottom: 1rem; }
+.contact-info-card p.lead { margin-bottom: 1.8rem; color: #dce6df; }
+.contact-detail { margin-bottom: 1.2rem; font-size: 1.05rem; }
+.contact-detail strong { display: block; color: var(--gold); font-size: 0.85rem; text-transform: uppercase; }
+.contact-detail a { color: #fff; text-decoration: none; font-weight: 600; }
+.contact-box { background: #f8faf9; padding: 2.5rem; border-radius: 12px; border: 1px solid #dbe5df; }
+.form-group { margin-bottom: 1.2rem; }
+label { display: block; margin-bottom: 0.4rem; font-weight: 600; color: var(--green-dark); }
+input, select, textarea { width: 100%; padding: 0.85rem; border: 1px solid #cbd5e1; border-radius: 8px; font-family: inherit; font-size: 1rem; background: #fff; }
+footer { background: var(--green-dark); color: #b8c9be; text-align: center; padding: 3rem 2rem; border-top: 3px solid var(--gold); }
+footer strong { color: var(--cream); }
+@media (max-width: 768px) {
+  .promo-banner { flex-direction: column; text-align: center; }
+  .promo-price { text-align: center; }
+  .contact-wrapper { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.1rem; }
+  .nav-links { gap: 0.9rem; font-size: 0.82rem; }
+  .price-item { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+  .price-tag { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo-link">
+      <img src="https://i.postimg.cc/wBSJ5Qzx/logo-png-kopio.jpg
+" alt="Mailapojat Golf">
+      <div>MAILAPOJAT <span>GOLF</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hinnasto">Grippien vaihto</a></li>
+      <li><a href="#varret">Fujikura-varret</a></li>
+      <li><a href="#valikoima">Mailat &amp; Varusteet</a></li>
+      <li><a href="#yhteys">Ota yhteyttä</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <img src="https://i.postimg.cc/wBSJ5Qzx/logo-png-kopio.jpg
+" alt="Mailapojat Golf" class="hero-logo">
+  <div class="hero-badge">Etelä-Haaga, Helsinki</div>
+  <h1>Golfmailojen grippien vaihto ja välineet</h1>
+  <p>Pidä ote pelissä kunnossa! Vaihdamme uudet huippugripit mailoihisi nopeasti ja ammattitaidolla Helsingin Etelä-Haagassa.</p>
+  <div class="hero-buttons">
+    <a href="mailto:mailapojat@gmail.com" class="btn">Tilaukset: mailapojat@gmail.com</a>
+    <a href="#hinnasto" class="btn btn-outline">Katso hinnasto</a>
+  </div>
+</div>
+<div class="bg-light" id="hinnasto">
+  <section>
+    <div class="section-header">
+      <h2 class="section-title">Golfmailojen grippien vaihto</h2>
+      <p class="section-subtitle">Kaikki hinnat sisältävät uuden gripin, teippauksen ja ammattitaitoisen asennuksen</p>
+    </div>
+    <div class="promo-banner">
+      <div>
+        <span class="promo-tag">Tarjouspaketti</span>
+        <h3>Karma Velour Standard – Koko bägiin</h3>
+        <p>Päivitä koko mailasettisi kerralla uuteen uskoon! Laadukkaat ja pitävät Karma Velour Standard -gripit asennettuna koko bägiin (max. 13 mailaa).</p>
+      </div>
+      <div class="promo-price">
+        <span class="amount">99 €</span>
+        <span class="unit">asennettuna</span>
+      </div>
+    </div>
+    <div class="grip-highlight">
+      <h3>Golf Pride Tour Velvet 360 (Standard &amp; Midsize)</h3>
+      <p>Kiertueiden suosituin klassikkogrippi suoraan hyllystä – hinnat valmiiksi asennettuna:</p>
+    </div>
+    <div class="price-container">
+      <div class="price-item">
+        <div class="price-info">
+          <h4>1–3 mailaa (Golf Pride Tour Velvet 360)</h4>
+          <span>Yksittäisten mailojen, kuten draiverin tai wedgen päivitys asennettuna</span>
+        </div>
+        <div class="price-tag">18 € / kpl</div>
+      </div>
+      <div class="price-item">
+        <div class="price-info">
+          <h4>4–9 mailaa (Golf Pride Tour Velvet 360)</h4>
+          <span>Esimerkiksi rautasetin tai puumailojen grippien vaihto asennettuna</span>
+        </div>
+        <div class="price-tag">16 € / kpl</div>
+      </div>
+      <div class="price-item">
+        <div class="price-info">
+          <h4>10+ mailaa (Golf Pride Tour Velvet 360)</h4>
+          <span>Koko bägin päivitys kerralla kuntoon asennettuna</span>
+        </div>
+        <div class="price-tag">15 € / kpl</div>
+      </div>
+    </div>
+    <p class="price-note">Kysy myös muita grippimalleja, putterigrippejä sekä erikoisgrippejä tilauksesta!</p>
+  </section>
+</div>
+
+<section id="varret">
+  <div class="section-header">
+    <h2 class="section-title">Fujikura Ventus VeloCore+ / TR -varret</h2>
+    <p class="section-subtitle">Valitse sopiva profiili, jäykkyys ja paino – saatavilla myös adapterilla ja gripillä asennettuna</p>
+  </div>
+  <div class="shaft-grid">
+    <div class="shaft-card">
+      <div class="shaft-top shaft-red">
+        <span>High Launch / Mid Spin</span>
+        <h3>Ventus TR / VeloCore+ Red</h3>
+      </div>
+      <div class="shaft-body">
+        <p class="shaft-desc">Korkeampi lentorata ja erinomainen vakaus osumassa. Ihanteellinen pelaajalle, joka kaipaa lisää korkeutta ja carry-mittaa.</p>
+        <div class="shaft-selects">
+          <label for="red-flex">Valitse Flex</label>
+          <select id="red-flex">
+            <option>Regular (R)</option>
+            <option>Stiff (S)</option>
+          </select>
+          <label for="red-weight">Valitse Paino</label>
+          <select id="red-weight">
+            <option>5 (n. 50g)</option>
+            <option>6 (n. 60g)</option>
+          </select>
+          <label for="red-adapter">Adapteri (valinnainen)</label>
+          <select id="red-adapter">
+            <option>Pelkkä varsi (ei adapteria)</option>
+            <option>Titleist</option>
+            <option>TaylorMade</option>
+            <option>Ping (G410/G425/G430)</option>
+            <option>Callaway</option>
+            <option>Cobra</option>
+          </select>
+        </div>
+        <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Red', 'red-flex', 'red-weight', 'red-adapter')">Kysy hinta / Tilaa</button>
+      </div>
+    </div>
+    <div class="shaft-card">
+      <div class="shaft-top shaft-blue">
+        <span>Mid Launch / Low Spin</span>
+        <h3>Ventus TR / VeloCore+ Blue</h3>
+      </div>
+      <div class="shaft-body">
+        <p class="shaft-desc">Kiertueiden suosituin yleisprofiili. Keskitason lentorata ja hallittu alakierre yhdistettynä huippuluokan tuntumaan.</p>
+        <div class="shaft-selects">
+          <label for="blue-flex">Valitse Flex</label>
+          <select id="blue-flex">
+            <option>Regular (R)</option>
+            <option>Stiff (S)</option>
+            <option>X-Stiff (X)</option>
+          </select>
+          <label for="blue-weight">Valitse Paino</label>
+          <select id="blue-weight">
+            <option>5 (n. 50g)</option>
+            <option>6 (n. 60g)</option>
+            <option>7 (n. 70g)</option>
+            <option>8 (n. 80g)</option>
+            <option>9 (n. 90g)</option>
+          </select>
+          <label for="blue-adapter">Adapteri (valinnainen)</label>
+          <select id="blue-adapter">
+            <option>Pelkkä varsi (ei adapteria)</option>
+            <option>Titleist</option>
+            <option>TaylorMade</option>
+            <option>Ping (G410/G425/G430)</option>
+            <option>Callaway</option>
+            <option>Cobra</option>
+          </select>
+        </div>
+        <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Blue', 'blue-flex', 'blue-weight', 'blue-adapter')">Kysy hinta / Tilaa</button>
+      </div>
+    </div>
+    <div class="shaft-card">
+      <div class="shaft-top shaft-black">
+        <span>Low Launch / Low Spin</span>
+        <h3>Ventus TR / VeloCore+ Black</h3>
+      </div>
+      <div class="shaft-body">
+        <p class="shaft-desc">Matala, läpitunkeva lentorata ja minimaalinen spinni kovaa lyöville ja aggressiiviselle svingille.</p>
+        <div class="shaft-selects">
+          <label for="black-flex">Valitse Flex</label>
+          <select id="black-flex">
+            <option>Stiff (S)</option>
+            <option>X-Stiff (X)</option>
+          </select>
+          <label for="black-weight">Valitse Paino</label>
+          <select id="black-weight">
+            <option>5 (n. 50g)</option>
+            <option>6 (n. 60g)</option>
+            <option>7 (n. 70g)</option>
+            <option>8 (n. 80g)</option>
+            <option>9 (n. 90g)</option>
+          </select>
+          <label for="black-adapter">Adapteri (valinnainen)</label>
+          <select id="black-adapter">
+            <option>Pelkkä varsi (ei adapteria)</option>
+            <option>Titleist</option>
+            <option>TaylorMade</option>
+            <option>Ping (G410/G425/G430)</option>
+            <option>Callaway</option>
+            <option>Cobra</option>
+          </select>
+        </div>
+        <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Black', 'black-flex', 'black-weight', 'black-adapter')">Kysy hinta / Tilaa</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="bg-light" id="valikoima">
+  <section>
+    <div class="section-header">
+      <h2 class="section-title">Mailat ja varusteet</h2>
+      <p class="section-subtitle">Osta, päivitä tai kysy sopivia välineitä omaan bägiisi</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">⛳</div>
+        <h3>Golfmailat</h3>
+        <p>Tarkastetut ja pelivalmiit draiverit, väyläpuut, rautasetit, wedget ja putterit. Kysy ajankohtaista valikoimaa!</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎒</div>
+        <h3>Tarvikkeet &amp; varusteet</h3>
+        <p>Bägit, mailansuojat ja muut kentällä tarvittavat varusteet suoraan pelaajalta pelaajalle.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🤝</div>
+        <h3>Vaihto &amp; neuvonta</h3>
+        <p>Etkö ole varma sopiiko Standard- vai Midsize-grippi käteesi tai mikä varsi sopii svingillesi? Autamme valitsemaan oikeat välineet.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section id="yhteys">
+  <div class="section-header">
+    <h2 class="section-title">Ota yhteyttä</h2>
+    <p class="section-subtitle">Soita, tekstaa, laita WhatsAppia tai sähköpostia – ei väliä!</p>
+  </div>
+  <div class="contact-wrapper">
+    <div class="contact-info-card">
+      <h3>Mailapojat Golf</h3>
+      <p class="lead">Sovitaan nopeasti aika grippien vaihdolle tai mailojen ja varsien katsomiselle.</p>
+      <div class="contact-detail"><strong>Puhelin &amp; WhatsApp</strong><a href="tel:+358407382422">040 738 2422</a></div>
+      <div class="contact-detail"><strong>Sähköposti</strong><a href="mailto:mailapojat@gmail.com">mailapojat@gmail.com</a></div>
+      <div class="contact-detail"><strong>Sijainti</strong><span>Etelä-Haaga, Helsinki</span></div>
+    </div>
+    <div class="contact-box">
+<form name="yhteydenotto" method="POST" data-netlify="true">
+  <div class="form-group">
+    <label for="nimi">Nimi</label>
+    <input type="text" id="nimi" name="nimi" required placeholder="Oma nimesi">
+  </div>
+  <div class="form-group">
+    <label for="yhteystieto">Puhelinnumero tai sähköposti</label>
+    <input type="text" id="yhteystieto" name="yhteystieto" required placeholder="esim. 040 123 4567">
+  </div>
+  <div class="form-group">
+    <label for="asia">Asia koskee</label>
+    <select id="asia" name="asia">
+      <option>Tarjous: Karma Velour Standard koko bägiin (99 €)</option>
+      <option>Golf Pride Tour Velvet 360 (1–3 mailaa)</option>
+      <option>Golf Pride Tour Velvet 360 (4–9 mailaa)</option>
+      <option>Golf Pride Tour Velvet 360 (10+ mailaa)</option>
+      <option>Fujikura Ventus -varsi</option>
+      <option>Golfmailat ja varusteet</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label for="viesti">Viesti</label>
+    <textarea id="viesti" name="viesti" rows="4" required placeholder="Kerro tarkemmin tarpeestasi..."></textarea>
+  </div>
+  <button type="submit" class="btn" style="width: 100%;">Lähetä viesti</button>
+</form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Mailapojat Golf</strong> – Etelä-Haaga, Helsinki | 040 738 2422 | mailapojat@gmail.com</p>
+  <p style="margin-top: 0.5rem; font-size: 0.85rem;">&copy; 2026 Mailapojat Golf – mailapojatgolf.fi</p>
+</footer>
+
+<script>
+function tilaaVarsi(malli, flexId, weightId, adapterId) {
