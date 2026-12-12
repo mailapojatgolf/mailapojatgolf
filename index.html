@@ -111,9 +111,21 @@ footer strong { color: var(--cream); }
 }
 
 /* LIITÄ UUDET TYYLIT TÄHÄN (ennen </style>-tagia) */
-.product-img { width: 100%; height: 210px; object-fit: contain; background: #fff; padding: 1rem; border-bottom: 1px solid #dbe5df; display: block; }
-...
-
+.product-img { width: 100%; height: 180px; object-fit: contain; background: #fff; padding: 0.8rem; border-bottom: 1px solid #dbe5df; display: block; }
+.grip-card .product-img { height: 130px; padding: 0.6rem; }
+.grip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2.5rem; }
+@media (max-width: 850px) { .grip-grid { grid-template-columns: 1fr; } }
+.grip-card { background: #fff; border-radius: 14px; border: 1px solid #dbe5df; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,0.06); display: flex; flex-direction: column; justify-content: space-between; }
+.grip-card-body { padding: 1.4rem; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.grip-card h3 { color: var(--green-dark); font-size: 1.2rem; margin-bottom: 0.4rem; }
+.grip-card p { color: var(--gray); font-size: 0.9rem; margin-bottom: 1rem; }
+.grip-prices { background: var(--green-light); padding: 0.8rem 0.9rem; border-radius: 8px; font-size: 0.88rem; color: var(--dark); }
+.grip-prices div { display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.25rem 0; border-bottom: 1px solid rgba(20,59,36,0.08); }
+.grip-prices div:last-child { border-bottom: none; }
+.badge-soon { display: inline-block; background: #e2e8f0; color: #475569; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.6rem; }
+</style>
+</head>
+<body>
 </style>
 </head>
 </style>
@@ -176,8 +188,8 @@ footer strong { color: var(--cream); }
   <h1>Golfmailojen grippien vaihto ja välineet</h1>
   <p>Pidä ote pelissä kunnossa! Vaihdamme uudet huippugripit mailoihisi nopeasti ja ammattitaidolla Helsingin Etelä-Haagassa.</p>
   <div class="hero-buttons">
-    <a href="mailto:mailapojat@gmail.com" class="btn">Tilaukset: mailapojat@gmail.com</a>
-    <a href="#hinnasto" class="btn btn-outline">Katso hinnasto</a>
+    <a href="#yhteys" class="btn">Tilaukset lomakkeella</a>
+    <a href="#gripit" class="btn btn-outline">Katso hinnasto</a>
   </div>
 </div>
 <div class="bg-light" id="gripit">
@@ -187,7 +199,7 @@ footer strong { color: var(--cream); }
       <p class="section-subtitle">Laadukkaat gripit suoraan hyllystä – asennettuna tai irtomyyntinä</p>
     </div>
 
-    <div class="grip-grid">
+<div class="grip-grid">
       <div class="grip-card" id="karma-velvet">
         <img src="karmavelvet.jpg" alt="Karma Velour Standard" class="product-img">
         <div class="grip-card-body">
@@ -197,8 +209,9 @@ footer strong { color: var(--cream); }
             <p>Loistava pito ja pehmeä tuntuma koko bägiin edullisesti.</p>
           </div>
           <div class="grip-prices">
-            <div><span>13 kpl paketti asennettuna</span><strong>99 €</strong></div>
+            <div><span>Pelkkä grippi (ilman asennusta)</span><strong>6,50 € / kpl</strong></div>
             <div><span>Yksittäin asennettuna</span><strong>10 € / kpl</strong></div>
+            <div><span>13 kpl paketti asennettuna</span><strong>99 €</strong></div>
           </div>
         </div>
       </div>
@@ -208,13 +221,14 @@ footer strong { color: var(--cream); }
         <div class="grip-card-body">
           <div>
             <h3>Golf Pride Tour Velvet 360</h3>
-            <p>Kiertueiden suosituin klassikkogrippi (Standard &amp; Midsize). Hinnat sisältävät asennuksen:</p>
+            <p>Kiertueiden suosituin klassikkogrippi (Standard &amp; Midsize):</p>
           </div>
           <div class="grip-prices">
-            <div><span>1–3 mailaa</span><strong>18 € / kpl</strong></div>
-            <div><span>4–9 mailaa</span><strong>16 € / kpl</strong></div>
-            <div><span>10+ mailaa</span><strong>15 € / kpl</strong></div>
-            <div><span>13 kpl Tour-paketti</span><strong>195 €</strong></div>
+            <div><span>Pelkkä grippi (ilman asennusta)</span><strong>11 € / kpl</strong></div>
+            <div><span>1–3 mailaa asennettuna</span><strong>18 € / kpl</strong></div>
+            <div><span>4–9 mailaa asennettuna</span><strong>16 € / kpl</strong></div>
+            <div><span>10+ mailaa asennettuna</span><strong>15 € / kpl</strong></div>
+            <div><span>13 kpl Tour-paketti asennettuna</span><strong>195 €</strong></div>
           </div>
         </div>
       </div>
@@ -227,8 +241,8 @@ footer strong { color: var(--cream); }
             <p>Huippuluokan hybridigrippi paksummalla alaosalla maksimaaliseen kontrolliin ja pitoon.</p>
           </div>
           <div class="grip-prices">
+            <div><span>Pelkkä grippi (ilman asennusta)</span><strong>18 € / kpl</strong></div>
             <div><span>13 kpl paketti asennettuna</span><strong>260 €</strong></div>
-            <div><span>Yksittäiset mailat</span><strong>Kysy saatavuus</strong></div>
           </div>
         </div>
       </div>
