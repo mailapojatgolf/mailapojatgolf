@@ -90,8 +90,8 @@ section { max-width: 1100px; margin: 0 auto; padding: 5rem 2rem; }
   .price-item { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
   .price-tag { margin-left: 0; }
 }
-.product-img { width: 100%; height: 180px; object-fit: contain; background: #fff; padding: 0.8rem; border-bottom: 1px solid #dbe5df; display: block; }
-.grip-card .product-img { height: 130px; padding: 0.6rem; }
+.product-img { width: 100%; height: 200px; object-fit: contain; background: #fff; padding: 0.8rem; border-bottom: 1px solid #dbe5df; display: block; }
+.grip-card .product-img { height: 175px; padding: 0.8rem; }
 .grip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2.5rem; }
 @media (max-width: 850px) { .grip-grid { grid-template-columns: 1fr; } }
 .grip-card { background: #fff; border-radius: 14px; border: 1px solid #dbe5df; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,0.06); display: flex; flex-direction: column; justify-content: space-between; }
@@ -99,9 +99,28 @@ section { max-width: 1100px; margin: 0 auto; padding: 5rem 2rem; }
 .grip-card h3 { color: var(--green-dark); font-size: 1.2rem; margin-bottom: 0.4rem; }
 .grip-card p { color: var(--gray); font-size: 0.9rem; margin-bottom: 1rem; }
 .grip-prices { background: var(--green-light); padding: 0.8rem 0.9rem; border-radius: 8px; font-size: 0.88rem; color: var(--dark); }
-.grip-prices div { display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.25rem 0; border-bottom: 1px solid rgba(20,59,36,0.08); }
+.grip-prices div { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; padding: 0.3rem 0; border-bottom: 1px solid rgba(20,59,36,0.08); }
 .grip-prices div:last-child { border-bottom: none; }
+.grip-prices strong { white-space: nowrap; }
 .badge-soon { display: inline-block; background: #e2e8f0; color: #475569; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.6rem; }
+
+/* Yhteydenottolomake ja alapalkki */
+.contact-wrapper { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2.5rem; background: var(--green-dark); color: var(--white); padding: 2.5rem; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
+@media (max-width: 850px) { .contact-wrapper { grid-template-columns: 1fr; padding: 1.5rem; } }
+.contact-info h3 { font-size: 1.5rem; margin-bottom: 0.8rem; color: var(--gold); }
+.contact-info p { color: #d5e2da; margin-bottom: 1.5rem; font-size: 0.95rem; }
+.contact-detail { margin-bottom: 1rem; }
+.contact-detail strong { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--gold); margin-bottom: 0.2rem; }
+.contact-detail a, .contact-detail span { color: var(--white); text-decoration: none; font-size: 1.05rem; font-weight: 600; }
+.contact-form { background: var(--white); padding: 1.8rem; border-radius: 12px; color: var(--dark); }
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.35rem; color: var(--green-dark); }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.7rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 8px; font-family: inherit; font-size: 0.95rem; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--green-mid); box-shadow: 0 0 0 3px rgba(30,90,56,0.15); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+footer { background: #0d2617; color: #a7bdb0; text-align: center; padding: 2rem 1.5rem; font-size: 0.88rem; margin-top: 2rem; }
+footer strong { color: var(--white); }
+</style>
 </style>
 </head>
 <body>
