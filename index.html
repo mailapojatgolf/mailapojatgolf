@@ -180,184 +180,250 @@ footer strong { color: var(--cream); }
     <a href="#hinnasto" class="btn btn-outline">Katso hinnasto</a>
   </div>
 </div>
-<div class="bg-light" id="hinnasto">
+<div class="bg-light" id="gripit">
   <section>
     <div class="section-header">
-      <h2 class="section-title">Golfmailojen grippien vaihto</h2>
-      <p class="section-subtitle">Kaikki hinnat sisältävät uuden gripin, teippauksen ja ammattitaitoisen asennuksen</p>
+      <h2 class="section-title">Golfgripit &amp; paketit</h2>
+      <p class="section-subtitle">Laadukkaat gripit suoraan hyllystä – asennettuna tai irtomyyntinä</p>
     </div>
-    <div class="promo-banner">
-      <div>
-        <span class="promo-tag">Tarjouspaketti</span>
-        <h3>Karma Velour Standard – Koko bägiin</h3>
-        <p>Päivitä koko mailasettisi kerralla uuteen uskoon! Laadukkaat ja pitävät Karma Velour Standard -gripit asennettuna koko bägiin (max. 13 mailaa).</p>
-      </div>
-      <div class="promo-price">
-        <span class="amount">99 €</span>
-        <span class="unit">asennettuna</span>
-      </div>
-    </div>
-    <div class="grip-highlight">
-      <h3>Golf Pride Tour Velvet 360 (Standard &amp; Midsize)</h3>
-      <p>Kiertueiden suosituin klassikkogrippi suoraan hyllystä – hinnat valmiiksi asennettuna:</p>
-    </div>
-    <div class="price-container">
-      <div class="price-item">
-        <div class="price-info">
-          <h4>1–3 mailaa (Golf Pride Tour Velvet 360)</h4>
-          <span>Yksittäisten mailojen, kuten draiverin tai wedgen päivitys asennettuna</span>
+
+    <div class="grip-grid">
+      <div class="grip-card" id="karma-velvet">
+        <img src="karmavelvet.jpg" alt="Karma Velour Standard" class="product-img">
+        <div class="grip-card-body">
+          <div>
+            <span class="promo-tag">Tarjouspaketti</span>
+            <h3>Karma Velour Standard</h3>
+            <p>Loistava pito ja pehmeä tuntuma koko bägiin edullisesti.</p>
+          </div>
+          <div class="grip-prices">
+            <div><span>13 kpl paketti asennettuna</span><strong>99 €</strong></div>
+            <div><span>Yksittäin asennettuna</span><strong>10 € / kpl</strong></div>
+          </div>
         </div>
-        <div class="price-tag">18 € / kpl</div>
       </div>
-      <div class="price-item">
-        <div class="price-info">
-          <h4>4–9 mailaa (Golf Pride Tour Velvet 360)</h4>
-          <span>Esimerkiksi rautasetin tai puumailojen grippien vaihto asennettuna</span>
+
+      <div class="grip-card" id="tour-velvet">
+        <img src="tv-360.jpg" alt="Golf Pride Tour Velvet 360" class="product-img">
+        <div class="grip-card-body">
+          <div>
+            <h3>Golf Pride Tour Velvet 360</h3>
+            <p>Kiertueiden suosituin klassikkogrippi (Standard &amp; Midsize). Hinnat sisältävät asennuksen:</p>
+          </div>
+          <div class="grip-prices">
+            <div><span>1–3 mailaa</span><strong>18 € / kpl</strong></div>
+            <div><span>4–9 mailaa</span><strong>16 € / kpl</strong></div>
+            <div><span>10+ mailaa</span><strong>15 € / kpl</strong></div>
+            <div><span>13 kpl Tour-paketti</span><strong>195 €</strong></div>
+          </div>
         </div>
-        <div class="price-tag">16 € / kpl</div>
       </div>
-      <div class="price-item">
-        <div class="price-info">
-          <h4>10+ mailaa (Golf Pride Tour Velvet 360)</h4>
-          <span>Koko bägin päivitys kerralla kuntoon asennettuna</span>
+
+      <div class="grip-card" id="mcc-plus4">
+        <img src="mccplus4.jpg" alt="Golf Pride MCC Plus4" class="product-img">
+        <div class="grip-card-body">
+          <div>
+            <h3>Golf Pride MCC Plus4</h3>
+            <p>Huippuluokan hybridigrippi paksummalla alaosalla maksimaaliseen kontrolliin ja pitoon.</p>
+          </div>
+          <div class="grip-prices">
+            <div><span>13 kpl paketti asennettuna</span><strong>260 €</strong></div>
+            <div><span>Yksittäiset mailat</span><strong>Kysy saatavuus</strong></div>
+          </div>
         </div>
-        <div class="price-tag">15 € / kpl</div>
       </div>
     </div>
-    <p class="price-note">Kysy myös muita grippimalleja, putterigrippejä sekä erikoisgrippejä tilauksesta!</p>
   </section>
 </div>
 
-<section id="varret">
+<section id="mailat">
   <div class="section-header">
-    <h2 class="section-title">Fujikura Ventus VeloCore+ / TR -varret</h2>
-    <p class="section-subtitle">Valitse sopiva profiili, jäykkyys ja paino – saatavilla myös adapterilla ja gripillä asennettuna</p>
+    <h2 class="section-title">Golfmailat</h2>
+    <p class="section-subtitle">Tarkastetut ja pelivalmiit mailat Etelä-Haagasta</p>
   </div>
-  <div class="shaft-grid">
-    <div class="shaft-card">
-      <div class="shaft-top shaft-red">
-        <span>High Launch / Mid Spin</span>
-        <h3>Ventus TR / VeloCore+ Red</h3>
-      </div>
-      <div class="shaft-body">
-        <p class="shaft-desc">Korkeampi lentorata ja erinomainen vakaus osumassa. Ihanteellinen pelaajalle, joka kaipaa lisää korkeutta ja carry-mittaa.</p>
-        <div class="shaft-selects">
-          <label for="red-flex">Valitse Flex</label>
-          <select id="red-flex">
-            <option>Regular (R)</option>
-            <option>Stiff (S)</option>
-          </select>
-          <label for="red-weight">Valitse Paino</label>
-          <select id="red-weight">
-            <option>5 (n. 50g)</option>
-            <option>6 (n. 60g)</option>
-          </select>
-          <label for="red-adapter">Adapteri (valinnainen)</label>
-          <select id="red-adapter">
-            <option>Pelkkä varsi (ei adapteria)</option>
-            <option>Titleist</option>
-            <option>TaylorMade</option>
-            <option>Ping (G410/G425/G430)</option>
-            <option>Callaway</option>
-            <option>Cobra</option>
-          </select>
-        </div>
-        <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Red', 'red-flex', 'red-weight', 'red-adapter')">Kysy hinta / Tilaa</button>
-      </div>
+  <div class="grid">
+    <div class="card" id="uudet-mailat">
+      <div class="card-icon">✨</div>
+      <h3>Uudet mailat</h3>
+      <p>Uudet draiverit, väyläpuut, rautasetit ja wedget kilpailukykyiseen hintaan. Kysy ajankohtaista valikoimaa ja tilausmalleja!</p>
     </div>
-    <div class="shaft-card">
-      <div class="shaft-top shaft-blue">
-        <span>Mid Launch / Low Spin</span>
-        <h3>Ventus TR / VeloCore+ Blue</h3>
-      </div>
-      <div class="shaft-body">
-        <p class="shaft-desc">Kiertueiden suosituin yleisprofiili. Keskitason lentorata ja hallittu alakierre yhdistettynä huippuluokan tuntumaan.</p>
-        <div class="shaft-selects">
-          <label for="blue-flex">Valitse Flex</label>
-          <select id="blue-flex">
-            <option>Regular (R)</option>
-            <option>Stiff (S)</option>
-            <option>X-Stiff (X)</option>
-          </select>
-          <label for="blue-weight">Valitse Paino</label>
-          <select id="blue-weight">
-            <option>5 (n. 50g)</option>
-            <option>6 (n. 60g)</option>
-            <option>7 (n. 70g)</option>
-            <option>8 (n. 80g)</option>
-            <option>9 (n. 90g)</option>
-          </select>
-          <label for="blue-adapter">Adapteri (valinnainen)</label>
-          <select id="blue-adapter">
-            <option>Pelkkä varsi (ei adapteria)</option>
-            <option>Titleist</option>
-            <option>TaylorMade</option>
-            <option>Ping (G410/G425/G430)</option>
-            <option>Callaway</option>
-            <option>Cobra</option>
-          </select>
-        </div>
-        <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Blue', 'blue-flex', 'blue-weight', 'blue-adapter')">Kysy hinta / Tilaa</button>
-      </div>
-    </div>
-    <div class="shaft-card">
-      <div class="shaft-top shaft-black">
-        <span>Low Launch / Low Spin</span>
-        <h3>Ventus TR / VeloCore+ Black</h3>
-      </div>
-      <div class="shaft-body">
-        <p class="shaft-desc">Matala, läpitunkeva lentorata ja minimaalinen spinni kovaa lyöville ja aggressiiviselle svingille.</p>
-        <div class="shaft-selects">
-          <label for="black-flex">Valitse Flex</label>
-          <select id="black-flex">
-            <option>Stiff (S)</option>
-            <option>X-Stiff (X)</option>
-          </select>
-          <label for="black-weight">Valitse Paino</label>
-          <select id="black-weight">
-            <option>5 (n. 50g)</option>
-            <option>6 (n. 60g)</option>
-            <option>7 (n. 70g)</option>
-            <option>8 (n. 80g)</option>
-            <option>9 (n. 90g)</option>
-          </select>
-          <label for="black-adapter">Adapteri (valinnainen)</label>
-          <select id="black-adapter">
-            <option>Pelkkä varsi (ei adapteria)</option>
-            <option>Titleist</option>
-            <option>TaylorMade</option>
-            <option>Ping (G410/G425/G430)</option>
-            <option>Callaway</option>
-            <option>Cobra</option>
-          </select>
-        </div>
-        <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Black', 'black-flex', 'black-weight', 'black-adapter')">Kysy hinta / Tilaa</button>
-      </div>
+    <div class="card" id="kaytetyt-mailat">
+      <div class="card-icon">⛳</div>
+      <h3>Käytetyt mailat</h3>
+      <p>Kuntotarkastetut käytetyt laatuvälineet suoraan pelaajalta pelaajalle – tarvittaessa heti uusilla gripeillä varustettuna.</p>
     </div>
   </div>
 </section>
 
-<div class="bg-light" id="valikoima">
+<div class="bg-light" id="varret">
   <section>
     <div class="section-header">
-      <h2 class="section-title">Mailat ja varusteet</h2>
-      <p class="section-subtitle">Osta, päivitä tai kysy sopivia välineitä omaan bägiisi</p>
+      <h2 class="section-title">Fujikura Ventus VeloCore+ / TR -varret</h2>
+      <p class="section-subtitle">Valitse sopiva profiili, jäykkyys ja paino – saatavilla myös adapterilla ja gripillä asennettuna</p>
+    </div>
+    <div class="shaft-grid">
+      <div class="shaft-card" id="ventus-red">
+        <div class="shaft-top shaft-red">
+          <span>High Launch / Mid Spin</span>
+          <h3>Ventus TR / VeloCore+ Red</h3>
+        </div>
+        <img src="ventusred.jpg" alt="Fujikura Ventus Red" class="product-img">
+        <div class="shaft-body">
+          <p class="shaft-desc">Korkeampi lentorata ja erinomainen vakaus osumassa. Ihanteellinen pelaajalle, joka kaipaa lisää korkeutta ja carry-mittaa.</p>
+          <div class="shaft-selects">
+            <label for="red-flex">Valitse Flex</label>
+            <select id="red-flex">
+              <option>Regular (R)</option>
+              <option>Stiff (S)</option>
+            </select>
+            <label for="red-weight">Valitse Paino</label>
+            <select id="red-weight">
+              <option>5 (n. 50g)</option>
+              <option>6 (n. 60g)</option>
+            </select>
+            <label for="red-adapter">Adapteri (valinnainen)</label>
+            <select id="red-adapter">
+              <option>Pelkkä varsi (ei adapteria)</option>
+              <option>Titleist</option>
+              <option>TaylorMade</option>
+              <option>Ping (G410/G425/G430)</option>
+              <option>Callaway</option>
+              <option>Cobra</option>
+            </select>
+          </div>
+          <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Red', 'red-flex', 'red-weight', 'red-adapter')">Kysy hinta / Tilaa</button>
+        </div>
+      </div>
+
+      <div class="shaft-card" id="ventus-blue">
+        <div class="shaft-top shaft-blue">
+          <span>Mid Launch / Low Spin</span>
+          <h3>Ventus TR / VeloCore+ Blue</h3>
+        </div>
+        <img src="ventusblue.jpg" alt="Fujikura Ventus Blue" class="product-img">
+        <div class="shaft-body">
+          <p class="shaft-desc">Kiertueiden suosituin yleisprofiili. Keskitason lentorata ja hallittu alakierre yhdistettynä huippuluokan tuntumaan.</p>
+          <div class="shaft-selects">
+            <label for="blue-flex">Valitse Flex</label>
+            <select id="blue-flex">
+              <option>Regular (R)</option>
+              <option>Stiff (S)</option>
+              <option>X-Stiff (X)</option>
+            </select>
+            <label for="blue-weight">Valitse Paino</label>
+            <select id="blue-weight">
+              <option>5 (n. 50g)</option>
+              <option>6 (n. 60g)</option>
+              <option>7 (n. 70g)</option>
+              <option>8 (n. 80g)</option>
+              <option>9 (n. 90g)</option>
+            </select>
+            <label for="blue-adapter">Adapteri (valinnainen)</label>
+            <select id="blue-adapter">
+              <option>Pelkkä varsi (ei adapteria)</option>
+              <option>Titleist</option>
+              <option>TaylorMade</option>
+              <option>Ping (G410/G425/G430)</option>
+              <option>Callaway</option>
+              <option>Cobra</option>
+            </select>
+          </div>
+          <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Blue', 'blue-flex', 'blue-weight', 'blue-adapter')">Kysy hinta / Tilaa</button>
+        </div>
+      </div>
+
+      <div class="shaft-card" id="ventus-black">
+        <div class="shaft-top shaft-black">
+          <span>Low Launch / Low Spin</span>
+          <h3>Ventus TR / VeloCore+ Black</h3>
+        </div>
+        <img src="ventusblack.jpg" alt="Fujikura Ventus Black" class="product-img">
+        <div class="shaft-body">
+          <p class="shaft-desc">Matala, läpitunkeva lentorata ja minimaalinen spinni kovaa lyöville ja aggressiiviselle svingille.</p>
+          <div class="shaft-selects">
+            <label for="black-flex">Valitse Flex</label>
+            <select id="black-flex">
+              <option>Stiff (S)</option>
+              <option>X-Stiff (X)</option>
+            </select>
+            <label for="black-weight">Valitse Paino</label>
+            <select id="black-weight">
+              <option>5 (n. 50g)</option>
+              <option>6 (n. 60g)</option>
+              <option>7 (n. 70g)</option>
+              <option>8 (n. 80g)</option>
+              <option>9 (n. 90g)</option>
+            </select>
+            <label for="black-adapter">Adapteri (valinnainen)</label>
+            <select id="black-adapter">
+              <option>Pelkkä varsi (ei adapteria)</option>
+              <option>Titleist</option>
+              <option>TaylorMade</option>
+              <option>Ping (G410/G425/G430)</option>
+              <option>Callaway</option>
+              <option>Cobra</option>
+            </select>
+          </div>
+          <button type="button" class="btn" style="width: 100%;" onclick="tilaaVarsi('Fujikura Ventus Black', 'black-flex', 'black-weight', 'black-adapter')">Kysy hinta / Tilaa</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section id="huolto">
+  <div class="section-header">
+    <h2 class="section-title">Mailahuolto &amp; asennukset</h2>
+    <p class="section-subtitle">Nopea ja tarkka huoltopalvelu Etelä-Haagassa</p>
+  </div>
+  <div class="price-container">
+    <div class="price-item" id="grippien-vaihto">
+      <div class="price-info">
+        <h4>Omien grippien asennus (1–10 mailaa)</h4>
+        <span>Sisältää vanhan gripin poiston, teippauksen ja uuden asennuksen</span>
+      </div>
+      <div class="price-tag">7 € / maila</div>
+    </div>
+    <div class="price-item">
+      <div class="price-info">
+        <h4>Omien grippien asennus (yli 10 mailaa)</h4>
+        <span>Koko bägin omien grippien vaihto kerralla</span>
+      </div>
+      <div class="price-tag">6 € / maila</div>
+    </div>
+    <div class="price-item" id="varren-lyhennys">
+      <div class="price-info">
+        <h4>Varren lyhennys tai pidennys</h4>
+        <span>Räätälöidään mailojen pituus svingiisi sopivaksi</span>
+      </div>
+      <div class="price-tag">Kysy hinta</div>
+    </div>
+    <div class="price-item" id="adapterit">
+      <div class="price-info">
+        <h4>Adapterien vaihto &amp; asennus</h4>
+        <span>Puumailojen ja hybridien adapterien asennukset</span>
+      </div>
+      <div class="price-tag">Kysy hinta</div>
+    </div>
+  </div>
+</section>
+
+<div class="bg-light" id="varusteet">
+  <section>
+    <div class="section-header">
+      <h2 class="section-title">Varusteet</h2>
+      <p class="section-subtitle">Kentällä tarvittavat varusteet – valikoima laajenee pian!</p>
     </div>
     <div class="grid">
-      <div class="card">
-        <div class="card-icon">⛳</div>
-        <h3>Golfmailat</h3>
-        <p>Tarkastetut ja pelivalmiit draiverit, väyläpuut, rautasetit, wedget ja putterit. Kysy ajankohtaista valikoimaa!</p>
+      <div class="card" id="hanskat">
+        <span class="badge-soon">Tulossa pian</span>
+        <h3>Golfhanskat</h3>
+        <p>Laadukkaat ja kestävät golfhanskat. Kysy ennakkoon saatavuutta!</p>
       </div>
-      <div class="card">
-        <div class="card-icon">🎒</div>
-        <h3>Tarvikkeet &amp; varusteet</h3>
-        <p>Bägit, mailansuojat ja muut kentällä tarvittavat varusteet suoraan pelaajalta pelaajalle.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🤝</div>
-        <h3>Vaihto &amp; neuvonta</h3>
-        <p>Etkö ole varma sopiiko Standard- vai Midsize-grippi käteesi tai mikä varsi sopii svingillesi? Autamme valitsemaan oikeat välineet.</p>
+      <div class="card" id="tiit">
+        <span class="badge-soon">Tulossa pian</span>
+        <h3>Tiit</h3>
+        <p>Puu- ja muovitiit eri pituuksissa kierroksille.</p>
       </div>
     </div>
   </section>
