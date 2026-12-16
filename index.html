@@ -1672,6 +1672,25 @@ function tilaaMavrikSetti() {
     viestiKentta.focus();
   }
 }
+function paivitaToimitusKentat() {
+  const valitsin = document.getElementById('toimitustapa');
+  const osoiteRyhma = document.getElementById('osoite-ryhma');
+  const katu = document.getElementById('katuosoite');
+  const postinro = document.getElementById('postinumero');
+  const toimipaikka = document.getElementById('postitoimipaikka');
+
+  const valittuTeksti = valitsin.options[valitsin.selectedIndex].text;
+  const tarvitseeOsoitteen = !valittuTeksti.startsWith('Nouto');
+
+  osoiteRyhma.style.display = tarvitseeOsoitteen ? 'block' : 'none';
+  katu.required = tarvitseeOsoitteen;
+  postinro.required = tarvitseeOsoitteen;
+  toimipaikka.required = tarvitseeOsoitteen;
+
+  if (typeof paivitaLomakeYhteenveto === 'function') {
+    paivitaLomakeYhteenveto();
+  }
+}
 </script>
 
 </body>
