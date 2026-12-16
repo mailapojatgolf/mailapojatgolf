@@ -1225,28 +1225,35 @@
       </div>
     </div>
 
-    <form class="contact-form" id="order-form" action="https://formspree.io/f/xvkrzjdg" method="POST" onsubmit="viimeisteleLomake(event)">
+   <form class="contact-form" id="order-form" action="https://formspree.io/f/xvkrzjdg" method="POST" onsubmit="viimeisteleLomake(event)">
       <input type="hidden" name="kumppaniseuranta" id="hidden-partner-tag" value="Ei alennuskoodia">
       <input type="hidden" name="laskettu_loppusumma" id="hidden-final-total" value="0,00 €">
 
       <div class="form-row-2">
         <div class="form-group">
-          <label for="nimi">Nimi *</label>
-          <input type="text" id="nimi" name="nimi" placeholder="Oma nimesi" required>
+          <label for="nimi">Vastaanottajan nimi *</label>
+          <input type="text" id="nimi" name="nimi" placeholder="Etunimi Sukunimi" required>
         </div>
 
         <div class="form-group">
-          <label for="yhteystieto">Puhelinnumero tai sähköposti *</label>
-          <input type="text" id="yhteystieto" name="yhteystieto" placeholder="esim. 040 123 4567" required>
+          <label for="yhteystieto">Puhelinnumero (saapumisilmoitusta varten) *</label>
+          <input type="tel" id="yhteystieto" name="puhelin" placeholder="esim. 040 123 4567" required>
         </div>
+      </div>
+
+      <div class="form-group">
+        <label for="sahkoposti">Sähköposti (tilausvahvistus &amp; seurantalinkki) *</label>
+        <input type="email" id="sahkoposti" name="sahkoposti" placeholder="nimi@esimerkki.fi" required>
       </div>
 
       <div class="form-row-2">
         <div class="form-group">
           <label for="toimitustapa">Toimitustapa</label>
-          <select id="toimitustapa" name="toimitustapa" onchange="paivitaLomakeYhteenveto()">
-            <option value="0">Nouto / asennus Etelä-Haagasta (0 €)</option>
-            <option value="10">Kotiinkuljetus PK-seutu (10 €)</option>
+          <select id="toimitustapa" name="toimitustapa" onchange="paivitaToimitusKentat()">
+            <option value="0">Nouto / asennus Etelä-Haagasta 0 €</option>
+            <option value="5">Postitus lähimpään noutopisteeseen (gripit / pientarvikkeet) 5 €</option>
+            <option value="10">Postitus lähimpään noutopisteeseen (mailat / varret) 10 €</option>
+            <option value="10">Kotiinkuljetus PK-seutu 10 €</option>
           </select>
         </div>
 
@@ -1254,6 +1261,7 @@
           <label for="aihe">Asia koskee</label>
           <select id="aihe" name="aihe">
             <option value="Ostoskoritilaus">Ostoskoritilaus</option>
+            <option value="Callaway Mavrik Pro 5-PW">Callaway Mavrik Pro 5–PW (319 €)</option>
             <option value="Karma Velour -gripit">Karma Velour Standard -gripit</option>
             <option value="Golf Pride Tour Velvet 360">Golf Pride Tour Velvet 360</option>
             <option value="Golf Pride MCC Plus4">Golf Pride MCC Plus4</option>
@@ -1264,9 +1272,25 @@
         </div>
       </div>
 
-      <div class="form-group" id="osoite-ryhma" style="display:none;">
-        <label for="osoite">Toimitusosoite (PK-seutu) *</label>
-        <input type="text" id="osoite" name="toimitusosoite" placeholder="Katuosoite, postinumero ja kaupunki">
+      <!-- SHIPIT-YHTEENSOPIVAT TOIMITUS- JA NOUTOPISTETIEDOT -->
+      <div id="osoite-ryhma" style="display:none; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:14px; margin-bottom:16px;">
+        <p style="font-size:0.85rem; font-weight:700; color:#143b24; margin:0 0 10px 0;">
+          Toimitusosoite (paketti ohjataan lähimpään noutopisteeseen postinumeron perusteella)
+        </p>
+        <div class="form-group" style="margin-bottom:10px;">
+          <label for="katuosoite">Katuosoite *</label>
+          <input type="text" id="katuosoite" name="katuosoite" placeholder="esim. Vihdintie 9 A 1">
+        </div>
+        <div class="form-row-2">
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="postinumero">Postinumero *</label>
+            <input type="text" id="postinumero" name="postinumero" placeholder="esim. 00320" maxlength="5" inputmode="numeric">
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="postitoimipaikka">Postitoimipaikka *</label>
+            <input type="text" id="postitoimipaikka" name="postitoimipaikka" placeholder="esim. HELSINKI">
+          </div>
+        </div>
       </div>
 
       <!-- ALENNUSKOODI-OSIO -->
