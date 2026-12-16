@@ -970,10 +970,52 @@
       </div>
 
       <div class="clubs-grid">
+        <!-- CALLAWAY MAVRIK PRO 5-PW -->
+        <div class="club-card">
+          <div>
+            <span class="club-badge">Käytetty • Heti toimitukseen</span>
+            <!-- Kun otat setistä oman kuvan ja lataat GitHubiin nimellä mavrik-pro.jpg, poista kommenttimerkit alta:
+            <img src="mavrik-pro.jpg" alt="Callaway Mavrik Pro 5-PW Stiff" style="width:100%; height:190px; object-fit:contain; border-radius:10px; background:#f8fafc; margin:12px 0;">
+            -->
+            <h3 style="margin-top:12px;">Callaway Mavrik Pro 5–PW</h3>
+            <p style="font-size:0.9rem; color:#475569; margin-bottom:12px;">
+              Erittäin siistikuntoinen ja vähän pelattu pelaajan rautasetti. Kompakti lapaprofiili ja Flash Face Cup -lyöntipinta tarjoavat pehmeän tuntuman sekä tarkan pituuskontrollin.
+            </p>
+            <ul class="club-specs">
+              <li><strong>Mailat &amp; kätisyys:</strong> 5–PW (6 mailaa) / Oikea</li>
+              <li><strong>Varret:</strong> True Temper Elevate (Stiff)</li>
+              <li><strong>Kunto:</strong> Erittäin siisti – urat terävät, gripit 7/10</li>
+            </ul>
+
+            <div style="background:#f2f6f3; border:1px solid #d5e2da; border-radius:8px; padding:10px; margin-top:12px;">
+              <label for="mavrik-grip-select" style="display:block; font-size:0.8rem; font-weight:700; color:#143b24; margin-bottom:4px;">
+                Valitse uudet gripit asennettuna (työ 0 €):
+              </label>
+              <select id="mavrik-grip-select" onchange="paivitaMavrikHinta()" style="width:100%; padding:8px; border:1px solid #cbd5e1; border-radius:8px; font-size:0.88rem; background:#fff;">
+                <option value="0" data-nimi="Nykyiset gripit (7/10)">Ei vaihtoa – nykyiset gripit (+0 €)</option>
+                <option value="39" data-nimi="Karma Velour (6 kpl)">Karma Velour – 6 kpl (+39 € / 6,50 € kpl)</option>
+                <option value="66" data-nimi="Golf Pride Tour Velvet 360 Standard (6 kpl)">Tour Velvet 360 Standard – 6 kpl (+66 € / 11 € kpl)</option>
+                <option value="72" data-nimi="Golf Pride Tour Velvet 360 Midsize (6 kpl)">Tour Velvet 360 Midsize – 6 kpl (+72 € / 12 € kpl)</option>
+                <option value="108" data-nimi="Golf Pride MCC Plus4 Align Standard (6 kpl)">MCC Plus4 Align Standard – 6 kpl (+108 € / 18 € kpl)</option>
+              </select>
+              <small style="display:block; margin-top:5px; font-size:0.78rem; color:#475569;">
+                Maksat vain uusien grippien hinnan – asennus kaupan päälle!
+              </small>
+            </div>
+          </div>
+
+          <div style="margin-top:16px; padding-top:12px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; align-items:center; gap:10px;">
+            <div>
+              <span style="display:block; font-size:0.75rem; color:#64748b;">Yhteishinta</span>
+              <strong id="mavrik-total-price" style="font-size:1.25rem; color:#143b24;">319 €</strong>
+            </div>
+            <button type="button" class="btn" onclick="tilaaMavrikSetti()">Tilaa / Kysy</button>
+          </div>
+        </div>
         <!--
         <div class="club-card">
           <div>
-            <span class="club-badge">Uusi • Tilaustuote (3–5 pv)</span>
+            <span class="club-badge">Uusi • Tilaustuote (1-2 vk)</span>
             <img src="itleist-gts2.jpg" alt="Titleist GTS2 Driver Project X Titan" style="width:100%; height:190px; object-fit:contain; border-radius:10px; background:#f8fafc; margin:12px 0;">
             <h3>Titleist GTS2 Driver</h3>
             <p style="font-size:0.9rem; color:#475569; margin-bottom:12px;">
@@ -1579,7 +1621,33 @@
       if (btn.getAttribute('data-page') === sivuId) btn.classList.add('active');
     });
     window.scrollTo({ top: 0, behavior: 'smooth' });
+ }
+function paivitaMavrikHinta() {
+  const valitsin = document.getElementById('mavrik-grip-select');
+  const lisahinta = parseFloat(valitsin.value) || 0;
+  document.getElementById('mavrik-total-price').textContent = (319 + lisahinta) + ' €';
+}
+
+function tilaaMavrikSetti() {
+  const valitsin = document.getElementById('mavrik-grip-select');
+  const valittuGrippi = valitsin.options[valitsin.selectedIndex].getAttribute('data-nimi');
+  const kokonaisHinta = document.getElementById('mavrik-total-price').textContent;
+
+  if (typeof naytaSivu === 'function') {
+    naytaSivu('etusivu');
   }
+
+  const viestiKentta = document.querySelector('#yhteys textarea, form textarea');
+  if (viestiKentta) {
+    viestiKentta.value =
+      'Moi! Haluaisin tilata / kysyä lisää: Callaway Mavrik Pro 5–PW (True Temper Elevate Stiff).\n' +
+      'Grippivalinta: ' + valittuGrippi + '\n' +
+      'Yhteishinta: ' + kokonaisHinta + '\n' +
+      'Toimitustapa (Nouto Etelä-Haaga / Kotiinkuljetus 10 € / Posti): ';
+    viestiKentta.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    viestiKentta.focus();
+  }
+}
 </script>
 
 </body>
