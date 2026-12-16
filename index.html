@@ -1717,6 +1717,36 @@ function paivitaToimitusKentat() {
     paivitaLomakeYhteenveto();
   }
 }
+// 1. Mavrik Pro -kuvagallerian vaihto pikkukuvasta
+function vaihdaMavrikKuva(kuvaTiedosto, klikattuNappi) {
+  var paaKuva = document.getElementById('mavrik-main-img');
+  if (paaKuva) {
+    paaKuva.src = kuvaTiedosto;
+  }
+  document.querySelectorAll('.mavrik-thumb').forEach(function(el) {
+    el.style.borderColor = '#e2e8f0';
+  });
+  if (klikattuNappi) {
+    klikattuNappi.style.borderColor = '#143b24';
+  }
+}
+
+// 2. Tour Velvet 360 -kuvan automaattinen vaihto koon mukaan (Standard vs. Midsize)
+document.addEventListener('DOMContentLoaded', function() {
+  var tvKokoValitsin = document.getElementById('tv-size');
+  var tvKuva = document.getElementById('tv-product-img');
+
+  if (tvKokoValitsin && tvKuva) {
+    tvKokoValitsin.addEventListener('change', function() {
+      var valittu = tvKokoValitsin.value.toLowerCase();
+      if (valittu.indexOf('midsize') !== -1) {
+        tvKuva.src = 'tour-velvet-midsize.jpg.jpeg';
+      } else {
+        tvKuva.src = 'tour-velvet-standard.jpg.jpeg';
+      }
+    });
+  }
+});
 </script>
 
 </body>
