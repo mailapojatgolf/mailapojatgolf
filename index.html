@@ -1533,16 +1533,23 @@
   }
 
   function paivitaLomakeYhteenveto() {
-    var toimitusHinta = parseFloat(document.getElementById('toimitustapa').value) || 0;
-    var osoiteRyhma = document.getElementById('osoite-ryhma');
-    var osoiteInput = document.getElementById('osoite');
+  var valitsin = document.getElementById('toimitustapa');
+    var toimitusHinta = parseFloat(valitsin.value) || 0;
+    var valittuTeksti = valitsin.options[valitsin.selectedIndex].text;
+    var tarvitseeOsoitteen = !valittuTeksti.startsWith('Nouto');
 
-    if (toimitusHinta > 0) {
-      osoiteRyhma.style.display = 'block';
-      osoiteInput.required = true;
-    } else {
-      osoiteRyhma.style.display = 'none';
-      osoiteInput.required = false;
+    var osoiteRyhma = document.getElementById('osoite-ryhma');
+    var katu = document.getElementById('katuosoite');
+    var postinro = document.getElementById('postinumero');
+    var toimipaikka = document.getElementById('postitoimipaikka');
+
+    if (osoiteRyhma) {
+      osoiteRyhma.style.display = tarvitseeOsoitteen ? 'block' : 'none';
+    }
+    if (katu && postinro && toimipaikka) {
+      katu.required = tarvitseeOsoitteen;
+      postinro.required = tarvitseeOsoitteen;
+      toimipaikka.required = tarvitseeOsoitteen;
     }
 
     var tuoteSumma = laskeTuotteetYhteensa();
