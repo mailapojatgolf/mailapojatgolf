@@ -726,7 +726,7 @@
                 <div><span>13 kpl paketti asennettuna</span><strong>99 €</strong></div>
               </div>
             </div>
-            <div class="grip-order-box">
+            
               <div class="grip-controls">
                 <div>
                   <label for="karma-type">Toimitustapa</label>
@@ -764,84 +764,34 @@
               </div>
             </div>
             <div class="grip-order-box">
-              <div style="margin-bottom: 8px;">
-                <label for="tv-size">Koko</label>
-                <select id="tv-size" onchange="vaihdaTvKuva()">
-                  <option value="standard">Standard</option>
-                  <option value="midsize">Midsize</option>
-                </select>
-              </div>
-              <div class="grip-controls">
-                <div>
-                  <label for="tv-type">Toimitustapa</label>
-                  <select id="tv-type" onchange="paivitaGrippiHinta('tv')">
-                    <option value="installed">Asennettuna</option>
-                    <option value="loose">Pelkkä grippi</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="tv-qty">Määrä (kpl)</label>
-                  <select id="tv-qty" onchange="paivitaGrippiHinta('tv')"></select>
-                </div>
-              </div>
-              <div class="calc-price-row">
-                <span id="tv-note">13 kpl Tour-paketti!</span>
-                <strong id="tv-total">195,00 €</strong>
-              </div>
-              <button type="button" class="btn" style="width: 100%;" onclick="lisaaGrippiKoriin('tv')">Lisää ostoskoriin</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="grip-card">
-          <img src="tv-360.jpg" alt="Golf Pride Tour Velvet 360" class="product-img">
-          <div class="grip-card-body">
-            <div>
-              <h3>Golf Pride Tour Velvet 360</h3>
-              <p>Kiertueiden suosituin klassikkogrippi (Standard &amp; Midsize):</p>
-              <div class="grip-prices">
-                <div><span>Pelkkä grippi (irtomyynti)</span><strong>11 € / kpl</strong></div>
-                <div><span>1–3 mailaa asennettuna</span><strong>18 € / kpl</strong></div>
-                <div><span>4–9 mailaa asennettuna</span><strong>16 € / kpl</strong></div>
-                <div><span>10+ mailaa asennettuna</span><strong>15 € / kpl</strong></div>
-                <div><span>13 kpl Tour-paketti asennettuna</span><strong>195 €</strong></div>
-              </div>
-            </div>
-            <div class="grip-order-box">
-              <div class="grip-controls">
-                <div>
-                  <label for="tv-type">Toimitustapa</label>
-                  <select id="tv-type" onchange="paivitaGrippiHinta('tv')">
-                    <option value="installed">Asennettuna</option>
-                    <option value="loose">Pelkkä grippi</option>
-                  </select>
-                </div>
-                <div>
-                  <label for="tv-qty">Määrä (kpl)</label>
-                  <select id="tv-qty" onchange="paivitaGrippiHinta('tv')"></select>
-                </div>
-              </div>
-              <div class="calc-price-row">
-                <span id="tv-note">13 kpl Tour-paketti!</span>
-                <strong id="tv-total">195,00 €</strong>
-              </div>
-              <button type="button" class="btn" style="width: 100%;" onclick="lisaaGrippiKoriin('tv')">Lisää ostoskoriin</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="grip-card">
-          <img src="mccplus4.jpg" alt="Golf Pride MCC Plus4" class="product-img">
-          <div class="grip-card-body">
-            <div>
-              <h3>Golf Pride MCC Plus4</h3>
-              <p>Huippuluokan hybridigrippi paksummalla alaosalla maksimaaliseen kontrolliin ja pitoon.</p>
-              <div class="grip-prices">
-                <div><span>Pelkkä grippi (irtomyynti)</span><strong>18 € / kpl</strong></div>
-                <div><span>Yksittäin asennettuna</span><strong>22 € / kpl</strong></div>
-                <div><span>13 kpl paketti asennettuna</span><strong>260 €</strong></div>
-              </div>
-            </div>
+           <div style="margin-bottom: 8px;">
+             <label for="tv-size">Koko &amp; väri</label>
+             <select id="tv-size" onchange="document.getElementById('tv-product-img').src = (this.value === 'midsize') ? 'tour-velvet-midsize.jpg.jpeg' : 'tour-velvet-standard.jpg.jpeg';">
+               <option value="standard">Standard (Musta)</option>
+               <option value="midsize">Midsize (Valkomusta)</option>
+             </select>
+           </div>
+           <div class="grip-controls">
+             <div>
+               <label for="tv-type">Toimitustapa</label>
+               <select id="tv-type" onchange="paivitaGrippiHinta('tv')">
+                 <option value="installed">Asennettuna</option>
+                 <option value="loose">Pelkkä grippi</option>
+               </select>
+             </div>
+             <div>
+               <label for="tv-qty">Määrä (kpl)</label>
+               <select id="tv-qty" onchange="paivitaGrippiHinta('tv')"></select>
+             </div>
+           </div>
+           <div class="calc-price-row">
+             <span id="tv-note">13 kpl Tour-paketti!</span>
+             <strong id="tv-total">195,00 €</strong>
+           </div>
+           <button type="button" class="btn" style="width: 100%;" onclick="lisaaGrippiKoriin('tv')">Lisää ostoskoriin</button>
+         </div>
+       </div>
+     </div>
             <div class="grip-order-box">
               <div class="grip-controls">
                 <div>
